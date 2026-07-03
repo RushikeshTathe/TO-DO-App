@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do App</title>
+    <link rel= "stylesheet" href="style.css"/>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    
+    <div class="container">
+       <h1>
+To Do List
+<i class="fa-solid fa-list-check"></i>
+</h1>
+        <div class ="input-box">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+
+            <button id="addBtn">Add Task</button>
+        </div>
+        <ul id="taskList"></ul>
+        <div class="progress-container">
+            <div class="progress-info">
+                <span id="progressText">0/0 Completed</span>
+                <span id="progressPercent">0% </span>
+            </div>
+         <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
